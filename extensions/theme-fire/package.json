@@ -1,0 +1,22 @@
+{
+	"name": "theme-fire",
+	"displayName": "CodeFire Flame Theme",
+	"description": "Aggressive flame theme with burning reds and oranges",
+	"version": "1.0.0",
+	"publisher": "codefire",
+	"engines": {
+		"vscode": "*"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "CodeFire Flame",
+				"uiTheme": "vs-dark",
+				"path": "./themes/fire-color-theme.json"
+			}
+		]
+	}
+}
